@@ -4,9 +4,9 @@
 * [화면 기획서]()
 * [기획 발표자료]()
 * [스프린트 계획서]()
-* 데일리 스크럼
-    * [20191105](https://github.com/connect-foundation/2019-15/wiki/SCRUM-20191105)
 * [데모 영상]()
 * [기술 공유]()
 * [팀 회고록]()
 * [기타 회고록]()
+* 데일리 스크럼
+    * [20191105](https://github.com/connect-foundation/2019-15/wiki/SCRUM-20191105)
