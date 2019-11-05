@@ -8,6 +8,6 @@
 * [데모 영상]()
 * [기술 공유]()
 * [팀 회고록]()
-* [기타 회고록]()
+* [기타 회고록](https://github.com/connect-foundation/2019-15/wiki/%EA%B8%B0%ED%83%80-%ED%9A%8C%EA%B3%A0%EB%A1%9D)
 * 데일리 스크럼
     * [20191105](https://github.com/connect-foundation/2019-15/wiki/SCRUM-20191105)
