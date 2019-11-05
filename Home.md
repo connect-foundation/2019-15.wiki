@@ -1,5 +1,5 @@
-# (팀 이름)
-Welcome to the (팀 이름) wiki!
+# CatchMyMind
+Welcome to the **CatchMyMind** wiki!
 
 ## 조원
 |역할|이름|각오 한마디|
