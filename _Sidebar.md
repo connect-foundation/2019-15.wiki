@@ -1,4 +1,5 @@
 * [홈](https://github.com/connect-foundation/2019-15/wiki)
+* [그라운드 룰]()
 * [아이디어 계획서](https://github.com/connect-foundation/2019-15/wiki/%EC%95%84%EC%9D%B4%EB%94%94%EC%96%B4-%EA%B3%84%ED%9A%8D%EC%84%9C)
 * [Use Case](https://github.com/connect-foundation/2019-15/wiki/Use-case)
 * [기능 목록서](https://github.com/connect-foundation/2019-15/wiki/%EA%B8%B0%EB%8A%A5%EB%AA%A9%EB%A1%9D%EC%84%9C)
