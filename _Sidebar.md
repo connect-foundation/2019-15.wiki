@@ -1,4 +1,4 @@
-* [홈]()
+* [홈](https://github.com/connect-foundation/2019-15/wiki)
 * [아이디어 계획서]()
 * [Use Case]()
 * [기능 목록서]()
