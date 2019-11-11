@@ -83,7 +83,7 @@ Travis접속하여 `connect-foundation/2019-15` repo에 접속하여도 확인 �
 - DOCKER_FRONT_REPO catch-my-mind-front
 - DOCKER_BACK_REPO catch-my-mind-back
 
-- DOCKER_PASSWORD alsdud4347!
+- DOCKER_PASSWORD 
 - DOCKER_USERNAME minyoung403
 
-- DEVELOPER_PASSWORD qwer1234
+- DEVELOPER_PASSWORD 
