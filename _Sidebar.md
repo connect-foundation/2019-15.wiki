@@ -8,7 +8,7 @@
 * [스프린트 계획서](https://github.com/connect-foundation/2019-15/wiki/%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%EA%B3%84%ED%9A%8D%EC%84%9C)
 * [데일리 스크럼](https://github.com/connect-foundation/2019-15/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 * [데모 영상]()
-* [기술 공유]()
+* [기술 공유](https://github.com/connect-foundation/2019-15/wiki/%EA%B8%B0%EC%88%A0-%EA%B3%B5%EC%9C%A0)
 * [팀 회고록]()
 * [기타 회의록](https://github.com/connect-foundation/2019-15/wiki/%EA%B8%B0%ED%83%80-%ED%9A%8C%EC%9D%98%EB%A1%9D)
 
