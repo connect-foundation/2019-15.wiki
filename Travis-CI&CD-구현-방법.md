@@ -4,7 +4,7 @@ catch-my-mind 프로젝트의 CI/CD 구현 방법입니다.
 
 ![image](https://user-images.githubusercontent.com/42175543/68568230-612e7580-049e-11ea-98c5-63647750120c.png)
 
-수정 일자 : 2019-11-11  
+수정 일자 : 2019-11-11    
 dev front ip : 101.101.163.9  
 dev back ip : 106.10.44.74  
 dev db ip : 106.10.32.21  
