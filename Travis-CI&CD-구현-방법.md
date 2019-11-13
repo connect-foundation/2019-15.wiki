@@ -6,10 +6,9 @@ catch-my-mind 프로젝트의 CI/CD 구현 방법입니다.
 
 수정 일자 : 2019-11-11
 
-
-dev front ip : 101.101.163.9  
-dev back ip : 106.10.44.74  
-dev db ip : 106.10.32.21  
+dev front ip : 49.236.137.240  
+dev back ip : 49.236.137.39  
+dev db ip : 106.10.36.114  
 
 모든 서버 user는 `developer`로 접속 가능
 
@@ -74,8 +73,8 @@ Travis접속하여 `connect-foundation/2019-15` repo에 접속하여도 확인 �
 - BACK_IP ???
 - FRONT_IP ???
 
-- DEV_BACK_IP 101.101.163.9
-- DEV_FRONT_IP 106.10.44.74
+- DEV_BACK_IP 49.236.137.39
+- DEV_FRONT_IP 49.236.137.240
 
 - DOCKER_FRONT_DEV_REPO catch-my-mind-dev-front
 - DOCKER_BACK_DEV_REPO catch-my-mind-dev-back
