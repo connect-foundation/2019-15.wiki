@@ -1,4 +1,4 @@
-# CatchMyMind
+# Catch My Mind
 Welcome to the **CatchMyMind** wiki!
 
 ## 조원
@@ -10,14 +10,14 @@ Welcome to the **CatchMyMind** wiki!
 |팀원|최형준|나는 힙합이 싫어|
 
 ## 프로젝트 주제
-웹에서 즐기는 캐치마인드
+웹으로 즐길수 있는 캐치마인드
 
 ## 프로젝트 기능
 - 회원제 웹 게임
 - 친구 기능
 - 랜덤 게임
-- 프라이빗 게임
-- 3D 캐릭터
+- 비밀 게임
+
 
 ## 프로젝트 진행 기간
 2019.11.04 ~ 2019.12.24
