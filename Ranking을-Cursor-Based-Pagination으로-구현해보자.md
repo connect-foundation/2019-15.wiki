@@ -47,7 +47,7 @@ SELECT id, title, price,
   products(first: 10, after: "beforeLastCursor") {//지난 페이지의 마지막 커서를 기준으로 다음 10개의 데이터를 가져옴
     edges {
       cursor
-      node {//실제 하나 product의 데이터
+      node {//실제 하나의 데이터
         id
         title
         price
@@ -67,3 +67,60 @@ SELECT id, title, price,
 - node: 단일 데이터
 - pageInfo: 현재 페이지의 정보
 
+#### Apollo-client에서 새로운 페이지 요청
+Apollo-client에서는 useQuery와 같은 훅에서 fetchmore함수를 지원합니다    
+fetchmore함수에서 이전 데이터와 받아온 데이터를 합쳐 local state에 저장하고 query를 업데이트하여 간단하게 매번 새로운 페이지를 받아올 수 있습니다.
+
+```js
+const COMMENTS_QUERY = gql`
+  query Comments($cursor: String) {
+    Comments(first: 10, after: $cursor) {
+      edges {
+        node {
+          author
+          text
+        }
+      }
+      pageInfo {
+        endCursor
+        hasNextPage
+      }
+    }
+  }
+`;
+
+function CommentsWithData() {
+  const { data: { Comments: comments }, loading, fetchMore } = useQuery(
+    COMMENTS_QUERY
+  );
+
+  return (
+    <Comments
+      entries={comments || []}
+      onLoadMore={() =>
+        fetchMore({
+          variables: {
+            cursor: comments.pageInfo.endCursor
+          },
+          updateQuery: (previousResult, { fetchMoreResult }) => {
+            const newEdges = fetchMoreResult.comments.edges;
+            const pageInfo = fetchMoreResult.comments.pageInfo;
+
+            return newEdges.length
+              ? {
+                  // Put the new comments at the end of the list and update `pageInfo`
+                  // so we have the new `endCursor` and `hasNextPage` values
+                  comments: {
+                    __typename: previousResult.comments.__typename,
+                    edges: [...previousResult.comments.edges, ...newEdges],
+                    pageInfo
+                  }
+                }
+              : previousResult;
+          }
+        })
+      }
+    />
+  );
+}
+```
